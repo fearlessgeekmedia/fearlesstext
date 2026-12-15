@@ -17,7 +17,7 @@ You need the X11 and Xft dev files, plus `pkg-config`.
 Then run `make`.
 
 | System | Install command |
-|---|---|---|
+|---|---|
 | Debian / Ubuntu | `sudo apt install libx11-dev libxft-dev pkg-config` |
 | Fedora | `sudo dnf install libX11-devel libXft-devel pkgconf` |
 | Arch | `sudo pacman -S libx11 libxft pkgconf` |
