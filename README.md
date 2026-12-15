@@ -10,7 +10,22 @@ make
 ```
 
 Needs the X11 and Xft headers and libs (ports `libX11` and `libXft`).
-Other systems: adjust `INCLUDES` and `LIBS` in the Makefile.
+
+## Build (Linux)
+
+Debian / Ubuntu:
+
+```
+sudo apt install libx11-dev libxft-dev pkg-config
+make
+```
+
+Fedora:
+
+```
+sudo dnf install libX11-devel libXft-devel pkgconf
+make
+```
 
 ## Run
 
