@@ -23,7 +23,7 @@ Then run `make`.
 | Arch | `sudo pacman -S libx11 libxft pkgconf` |
 | Void | `sudo xbps-install libX11-devel libXft-devel pkg-config` |
 | openSUSE | `sudo zypper install libX11-devel libXft-devel pkgconf` |
-| Alpine | `sudo apk add libx11-dev libxft-dev pkgconf` |
+| Alpine | `sudo apk add libx11-dev libxft-dev pkgconf build-base linux-headers freetype-dev` |
 | Chimera | `sudo apk add libX11-devel libXft-devel pkgconf` |
 
 ## Run
