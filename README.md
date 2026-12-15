@@ -13,19 +13,18 @@ Needs the X11 and Xft headers and libs (ports `libX11` and `libXft`).
 
 ## Build (Linux)
 
-Debian / Ubuntu:
+You need the X11 and Xft dev files, plus `pkg-config`.
+Then run `make`.
 
-```
-sudo apt install libx11-dev libxft-dev pkg-config
-make
-```
-
-Fedora:
-
-```
-sudo dnf install libX11-devel libXft-devel pkgconf
-make
-```
+| System | Install command |
+|---|---|---|
+| Debian / Ubuntu | `sudo apt install libx11-dev libxft-dev pkg-config` |
+| Fedora | `sudo dnf install libX11-devel libXft-devel pkgconf` |
+| Arch | `sudo pacman -S libx11 libxft pkgconf` |
+| Void | `sudo xbps-install libX11-devel libXft-devel pkg-config` |
+| openSUSE | `sudo zypper install libX11-devel libXft-devel pkgconf` |
+| Alpine | `sudo apk add libx11-dev libxft-dev pkgconf` |
+| Chimera | `sudo apk add libX11-devel libXft-devel pkgconf` |
 
 ## Run
 
